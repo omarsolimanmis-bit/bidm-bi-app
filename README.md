@@ -1,8 +1,8 @@
 # Online Retail II · Executive BI Dashboard
 
-**Live app:** _add the Streamlit Community Cloud URL here_
-**Live report (GitHub Pages):** _add the GitHub Pages URL here_
-**Repository:** `https://github.com/<username>/bidm-bi-app`
+**Live app:** https://bidm-bi-app-82ujpshdvm3apo7rapp7sjw.streamlit.app/
+**Live report (GitHub Pages):** https://omarsolimanmis-bit.github.io/bidm-bi-app/
+**Repository:** https://github.com/omarsolimanmis-bit/bidm-bi-app
 
 ![Dashboard](assets/dashboard.png)
 
