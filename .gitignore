@@ -1,0 +1,20 @@
+# Environments and secrets -------------------------------------------------
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Python -------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data and build artefacts ------------------------------------------------
+data/_raw_*.xlsx
+*.log
+.DS_Store
+Thumbs.db
